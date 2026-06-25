@@ -18,11 +18,13 @@ I'm just a regular developer who enjoy programming.
 ### 📊 Activity & Statistics
 
 <p align="center">
-  <!-- GitHub Stats Card -->
-  <img src="https://github-readme-stats.vercel.app/api?username=PanduAshidiq&theme=tokyonight" alt="Main Stats" height="180px" />
-  
   <!-- Top Languages Card -->
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PanduAshidiq&layout=compact&theme=tokyonight" alt="Top Languages" height="180px" />
+</p>
+
+<p align="center">
+  <!-- GitHub Stats Card -->
+  <img src="https://github-readme-stats.vercel.app/api?username=PanduAshidiq&theme=tokyonight" alt="Main Stats" height="180px" />
 </p>
 
 <p align="center">
